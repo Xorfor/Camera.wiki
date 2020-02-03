@@ -4,4 +4,4 @@ The following example configuration files are available:
 
 | Name           | Purpose
 | :---           | :---
-| **default.py** | This is the default config.py as shipped with the software. In fact, this config file creates a test image.
+| **default.py** | This is the default `config.py` as shipped with the software. In fact, this config file creates a test image.
