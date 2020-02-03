@@ -2,6 +2,6 @@ Examples are available with already the correct settings for a certain used of t
 
 The following example configuration files are available:
 
-| Name         | Purpose
-| :---         | :---
-| *default.py* | This is the default config.py as shipped with the software. In fact, this config file creates a test image.
+| Name           | Purpose
+| :---           | :---
+| **default.py** | This is the default config.py as shipped with the software. In fact, this config file creates a test image.
