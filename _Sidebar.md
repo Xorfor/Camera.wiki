@@ -1,4 +1,4 @@
 * Introduction
 * Hardware
 * PIR
-* [Examples](Xorfor/Camera/wiki/Examples)
+* [Examples](/Xorfor/Camera/wiki/Examples)
