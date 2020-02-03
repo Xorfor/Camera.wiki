@@ -1,3 +1,4 @@
 * Introduction
 * Hardware
 * PIR
+* Examples
