@@ -1,3 +1,3 @@
-Introductio
-Hardware
-PIR
+* Introduction
+* Hardware
+* PIR
