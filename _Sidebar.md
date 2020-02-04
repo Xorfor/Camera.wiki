@@ -2,5 +2,7 @@
 * Hardware
 * PIR
 * Configuration
-  * Modus
+  * [Modus](/Xorfor/Camera/wiki/Modus)
 * [Examples](/Xorfor/Camera/wiki/Examples)
+* Useful software
+  * ffmpeg
