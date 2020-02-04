@@ -11,5 +11,4 @@ Make sure the camera is enabled
 1. Start up your Raspberry Pi
 1. Go into the Raspberry Pi Configuration tool
 1. Select the Interfaces tab and ensure that the camera is enabled
-
 1. Reboot your Raspberry Pi
