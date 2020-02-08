@@ -7,3 +7,4 @@
 * Useful software
   * screen
   * ffmpeg
+  * [deepskytracker](http://deepskystacker.free.fr/english/index.html)
