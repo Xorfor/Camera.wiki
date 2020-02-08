@@ -6,5 +6,5 @@
 * [Examples](/Xorfor/Camera/wiki/Examples)
 * Useful software
   * screen
-  * ffmpeg
+  * [FFmpeg](https://www.ffmpeg.org/)
   * [deepskytracker](http://deepskystacker.free.fr/english/index.html)
