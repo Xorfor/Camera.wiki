@@ -2,13 +2,13 @@
 * Hardware
 * PIR
 * [Configuration](/Xorfor/Camera/wiki/Configuration)
-  * [Application](/Xorfor/Camera/wiki/Application)
-    * [appLoggingLevel](/Xorfor/Camera/wiki/LoggingLevel)
-    * [appModus](/Xorfor/Camera/wiki/Modus)
   * Global settings
     * gbImageDir
     * gbVideoDir
     * gbDateTimeFormat
+  * [Application](/Xorfor/Camera/wiki/Application)
+    * [appLoggingLevel](/Xorfor/Camera/wiki/LoggingLevel)
+    * [appModus](/Xorfor/Camera/wiki/Modus)
 * [Examples](/Xorfor/Camera/wiki/Examples)
 * Useful software
   * [screen](/Xorfor/Camera/wiki/screen:-Keep-processes-running-despite-a-dropped-donnection)
