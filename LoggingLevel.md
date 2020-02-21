@@ -1,10 +1,15 @@
 The following log levels are available:
 ```
-    logging.NOSET
+    logging.NOTSET
     logging.DEBUG
     logging.INFO
     logging.WARNING
     logging.ERROR
     logging.CRITICAL
 ```
-    Default = `logging.NOSET`
+Default
+
+  `logging.NOTSET`
+
+Example:
+   `logging.CRITICAL`
