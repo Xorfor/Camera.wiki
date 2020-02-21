@@ -6,3 +6,7 @@
 | **PIRVIDEO**    | Make video when PIR is triggered
 | **TESTIMAGE**   | Test image
 | **TIMELAPSE**   | Make timelapse images
+
+## Usage
+
+appModus = modus.TESTIMAGE
