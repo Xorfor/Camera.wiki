@@ -1,7 +1,7 @@
 * Introduction
 * Hardware
 * PIR
-* Configuration
+* [Configuration](/Xorfor/Camera/wiki/Configuration)
   * [Modus](/Xorfor/Camera/wiki/Modus)
 * [Examples](/Xorfor/Camera/wiki/Examples)
 * Useful software
