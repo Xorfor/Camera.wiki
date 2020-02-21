@@ -3,8 +3,8 @@
 * PIR
 * [Configuration](/Xorfor/Camera/wiki/Configuration)]
   * Global settings
-    * gbImageDir # Directory to store images
-    * gbVideoDir # Directory to store video files
+    * gbImageDir
+    * gbVideoDir
     * gbDateTimeFormat
   * [Application](/Xorfor/Camera/wiki/Application)
     * [appLoggingLevel](/Xorfor/Camera/wiki/LoggingLevel)
