@@ -1,1 +1,1 @@
-# Application settings
+## Application settings
