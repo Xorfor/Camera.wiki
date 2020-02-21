@@ -1,0 +1,1 @@
+To use this application, you have to setup the configuration file `config.py`.
