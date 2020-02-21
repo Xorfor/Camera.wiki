@@ -2,7 +2,7 @@
 * Hardware
 * PIR
 * [Configuration](/Xorfor/Camera/wiki/Configuration)
-  * Application
+  * [Application](/Xorfor/Camera/wiki/Application)
     * appLogging
     * [appModus](/Xorfor/Camera/wiki/Modus)
 * [Examples](/Xorfor/Camera/wiki/Examples)
