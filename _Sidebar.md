@@ -1,10 +1,10 @@
 * [Home](/Xorfor/Camera/wiki/Home)
 * Hardware
 * PIR
+* [Configuration](/Xorfor/Camera/wiki/Configuration)
   * [Application](/Xorfor/Camera/wiki/Application)
     * [appLoggingLevel](/Xorfor/Camera/wiki/LoggingLevel)
     * [appModus](/Xorfor/Camera/wiki/Modus)
-* [Configuration](/Xorfor/Camera/wiki/Configuration)
   * Global settings
     * gbImageDir
     * gbVideoDir
