@@ -3,7 +3,7 @@
 * PIR
 * [Configuration](/Xorfor/Camera/wiki/Configuration)
   * [Application](/Xorfor/Camera/wiki/Application)
-    * appLogging
+    * [appLoggingLevel](/Xorfor/Camera/wiki/LoggingLevel)
     * [appModus](/Xorfor/Camera/wiki/Modus)
 * [Examples](/Xorfor/Camera/wiki/Examples)
 * Useful software
