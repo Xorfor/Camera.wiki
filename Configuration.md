@@ -4,5 +4,5 @@ This `config.py` consists several parts to control the application:
 
 * Application
   * appLoggingLevel
-  * appModus
+  * [appModus](/Xorfor/Camera/wiki/Modus)
 * Global
