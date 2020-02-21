@@ -1,1 +1,3 @@
 ## Application settings
+* appLoggingLevel
+* appModus
