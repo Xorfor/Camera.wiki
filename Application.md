@@ -1,3 +1,3 @@
 ## Application settings
-* appLoggingLevel
-* appModus
+* [appLoggingLevel](/Xorfor/Camera/wiki/LoggingLevel)
+* [appModus](/Xorfor/Camera/wiki/Modus)
