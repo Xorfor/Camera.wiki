@@ -2,7 +2,7 @@
 * Hardware
 * PIR
 * [Configuration](/Xorfor/Camera/wiki/Configuration)
-  * [Modus](/Xorfor/Camera/wiki/Modus)
+  * [appModus](/Xorfor/Camera/wiki/Modus)
 * [Examples](/Xorfor/Camera/wiki/Examples)
 * Useful software
   * [screen](/Xorfor/Camera/wiki/screen:-Keep-processes-running-despite-a-dropped-donnection)
