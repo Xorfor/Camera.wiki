@@ -10,4 +10,5 @@
 
 ## Usage
 In the `config.py`
+
 `appModus = modus.TESTIMAGE`
