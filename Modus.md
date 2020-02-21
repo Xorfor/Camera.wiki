@@ -9,5 +9,5 @@
 | **TIMELAPSE**   | Make timelapse images
 
 ## Usage
-
-appModus = modus.TESTIMAGE
+In the `config.py`
+`appModus = modus.TESTIMAGE`
