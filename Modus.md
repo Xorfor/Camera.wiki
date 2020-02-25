@@ -11,4 +11,7 @@
 ## Usage
 In the `config.py`
 
-`appModus = modus.TESTIMAGE`
+```
+# Modus. Default = modus.TESTIMAGE
+appModus = modus.TESTIMAGE
+```
