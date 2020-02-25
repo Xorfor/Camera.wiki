@@ -1,15 +1,20 @@
 The following log levels are available:
 ```
-    logging.NOTSET
-    logging.DEBUG
-    logging.INFO
-    logging.WARNING
-    logging.ERROR
-    logging.CRITICAL
+logging.DEBUG
+logging.INFO
+logging.WARNING
+logging.ERROR
+logging.CRITICAL
+logging.NOTSET
 ```
 Default
 
-  `logging.NOTSET`
+```
+logging.NOTSET
+```
 
 Example:
-   `logging.CRITICAL`
+```
+# Logging level. Default = logging.NOTSET
+logging.CRITICAL
+```
