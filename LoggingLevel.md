@@ -8,12 +8,11 @@ logging.CRITICAL
 logging.NOTSET
 ```
 Default
-
 ```
 logging.NOTSET
 ```
-
-Example:
+## Usage
+In the `config.py`
 ```
 # Logging level. Default = logging.NOTSET
 logging.CRITICAL
